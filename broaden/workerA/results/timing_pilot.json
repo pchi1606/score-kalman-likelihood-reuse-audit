@@ -1,0 +1,69 @@
+{
+ "n6_q1q3": {
+  "per_seed_s": {
+   "single": 1.2435587406158448,
+   "reuse": 3.0598215579986574,
+   "predict": 0.758265209197998,
+   "ekf": 0.04689021110534668,
+   "ukf": 0.3096605777740479
+  },
+  "projected_core_h": 0.6091741853290136,
+  "full_arms": [
+   "single",
+   "reuse",
+   "predict",
+   "ekf",
+   "ukf",
+   "tau",
+   "tempered",
+   "replay"
+  ]
+ },
+ "n8_q1q3": {
+  "per_seed_s": {
+   "single": 8.273988246917725,
+   "reuse": 23.166303730010988,
+   "predict": 2.5426158905029297,
+   "ekf": 0.07114315032958984,
+   "ukf": 0.44870972633361816
+  },
+  "projected_core_h": 4.123168942663405,
+  "full_arms": [
+   "single",
+   "reuse",
+   "predict",
+   "ekf",
+   "ukf",
+   "tau",
+   "tempered",
+   "replay"
+  ]
+ },
+ "r4_n4": {
+  "per_seed_s": {
+   "single": 1.2175955295562744,
+   "reuse": 8.22200517654419,
+   "predict": 1.0095411777496337
+  },
+  "projected_core_h": 0.6481520785225763,
+  "full_arms": [
+   "single",
+   "reuse",
+   "predict",
+   "tau"
+  ]
+ },
+ "grid_horizon100": {
+  "per_seed_s": {
+   "single": 3.0176069259643556,
+   "reuse": 4.293368768692017,
+   "ekf": 0.31441640853881836
+  },
+  "projected_core_h": 0.423632894621955,
+  "full_arms": [
+   "single",
+   "reuse",
+   "ekf"
+  ]
+ }
+}

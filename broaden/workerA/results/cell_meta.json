@@ -1,0 +1,14 @@
+{
+ "n6_q1q3": {
+  "tau": 1.9731979695431472,
+  "tau_basis": "1+mean accepted reuse, same seeds"
+ },
+ "n8_q1q3": {
+  "tau": 2.2736363636363635,
+  "tau_basis": "1+mean accepted reuse, same seeds"
+ },
+ "r4_n4": {
+  "tau": 3.105989847715736,
+  "tau_basis": "1+mean accepted reuse, same seeds"
+ }
+}
